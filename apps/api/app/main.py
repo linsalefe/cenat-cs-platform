@@ -29,6 +29,7 @@ from app.api.routes.users import router as users_router
 from app.api.routes.workflows import router as workflows_router
 from app.jobs.scheduler import start_scheduler, shutdown_scheduler
 from app.api.routes.whatsapp_templates import router as whatsapp_templates_router
+from app.api.routes.crm_leitura import router as crm_leitura_router
 
 
 @asynccontextmanager
@@ -72,6 +73,7 @@ app.include_router(whatsapp_templates_router, prefix="/api")
 app.include_router(reports_router, prefix="/api")
 app.include_router(users_router, prefix="/api")
 app.include_router(workflows_router, prefix="/api")
+app.include_router(crm_leitura_router, prefix="/api")
 
 
 @app.get("/health")
